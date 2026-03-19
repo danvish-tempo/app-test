@@ -1,0 +1,15 @@
+.container {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.centered {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
